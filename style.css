@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: rgb(243, 168, 168);
+    color: blueviolet;
+    font-family: "Caveat";
+    font-weight: 400;
+}
+
+header {
+    padding: 2rem;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+header h1 {
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: aqua;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #9780ff;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+h2 {
+    color: blueviolet;
+    font-size: 1.2rem;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #2000b1;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+     accent-color: #8e008e;
+}
+
+input::placeholder,textarea::placeholder {
+    color: black;
+}
+
+select {
+    cursor:pointer;
+    background-color:#2f00ff;
+    color:#ea00ff;
+    border-radius: 5px;
+    border:none;
+    outline:none;
+    padding:0.6rem;
+}
+
+img {
+    width: 50%;
+    border-radius: 5px;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+}
+
+th {
+   background-color:#2000b1;
+   color:#8e008e;
+   padding:1rem;
+}
+
+td {
+    color:#2000b1;
+    padding: 1rem;
+    text-align: center;
+}
+
+details {
+    background-color:#c2b4ff;
+    border-radius: 5px;
+    padding:2rem;
+}
+
+ol {
+    margin-left: 1.5rem;
+}
+
+ol li {
+    padding: 0.7rem;
+}
+
+fieldset {
+  border: 2px solid #9780ff;
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+legend {
+  color: #331F19;
+  padding: 0 0.5rem;
+}
+
+textarea {
+  width: 100%;
+  outline: none;
+  border-radius: 5px;
+  border: 2px solid #9780ff;
+  background-color: transparent;
+  padding: 0.6rem;
+}
+
+button {
+  background-color: #9780ff;
+  border: none;
+  padding: 0.8rem;
+  color: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 0.8rem;
+}
+
+button:hover {
+  background-color: #000000;
+}
+
+footer {
+  background-color: #9780ff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.paragrafo-footer {
+  color: #ea00ff;
+}
+
+footer a {
+  text-decoration: none;
+  color: #ea00ff;
+}
+
+#resultado {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background: #2f00ff;
+    color: #2000b1;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+button:hover {
+    transform: scale(1.03);
+    transition: .3s;
+}

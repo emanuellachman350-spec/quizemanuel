@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Vôlei</title>
+</head>
+<body>
+    <header>Quiz sobre Vôlei
+      <p>Este quiz foi criado para saber quanto você sabe sobre o 
+        <abbr title="Voleibol (chamado frequentemente no Brasil de Vôlei e em Portugal de Vólei) é um esporte praticado numa quadra dividida em três partes por uma rede, possuindo duas equipes de seis jogadores em cada lado. O voleibol foi originalmente chamado de Mintonette, devido à sua semelhança com o Badminton. Ele também tem alguns elementos de tênis e handebol e até beisebol porque no conjunto de regras original havia 9 entradas com três saídas (saques).[1] O objetivo da modalidade é fazer a bola passar sobre a rede de modo a que a bola toque no chão dentro da quadra adversária, ao mesmo tempo que se evita que os adversários consigam fazer o mesmo. O voleibol é um desporto olímpico, regulado pela Fédération Internationale de Volleyball (FIVB).">Vôlei
+       </abbr>
+     </p>
+    </header>
+    <main>
+        <section>
+            <h2>Sobre o quiz</h2>
+            <p>Responda com atenção, cuidado, e seja esperto, no final, veremos sua nota.
+            </p>
+        </section>
+        <section>
+            <h2>Quantos jogadores de cada equipe ficam em quadra durante uma partida de vôlei?</h2>
+            <form>
+                <input type="radio" id="p1a" name="pergunta1" value="5">
+                <label for="p1a">5</label><br>
+                <input type="radio" id="p1b" name="pergunta1" value="6">
+                <label for="p1b">6</label><br>
+                <input type="radio" id="p1c" name="pergunta1" value="7">
+                <label for="p1c">7</label><br>
+                <input type="radio" id="p1d" name="pergunta1" value="8ccc">
+                <label for="p1d">8</label><br>
+            </form>
+        </section>
+        <section>
+            <h2>Escreva o nome do fundamento utilizado para iniciar uma jogada, enviando a bola para a quadra adversária.
+                <form>
+                  <input 
+                    type="text" 
+                    id="p2" 
+                    name="pergunta2" 
+                    placeholder="Digite aqui...">
+                
+                </form>
+            </h2>
+        </section>
+
+        <section>
+            <h2>Digite a senha secreta relacionada ao fundamento defensivo do vôlei.
+                <form><input 
+                    type="password" 
+                    id="p3" 
+                    name="pergunta3" 
+                    placeholder="Digite aqui...">                
+                    </form>
+            </h2>
+        </section>
+        <section>
+            <h2>Informe a data de criação oficial do vôlei por William G. Morgan.
+            </h2>
+            <form>
+                <input 
+                type="date" 
+                id="p4" 
+                name="pergunta4">
+            </form>
+        </section>
+        <section>
+            <h2>Marque todos os fundamentos do vôlei:
+            </h2>
+            <form> 
+                <input type="checkbox" id="p5a" name="pergunta5">
+                <label for="p5a">Saque</label><br>
+                
+                <input type="checkbox" id="p5b" name="pergunta5">
+                <label for="p5b">Manchete</label><br>
+                
+                <input type="checkbox" id="p5c" name="pergunta5">
+                <label for="p5c">Bloqueio</label><br>
+                
+                <input type="checkbox" id="p5d" name="pergunta5">
+                <label for="p5d">Escanteio</label><br>
+                
+                <input type="checkbox" id="p5e" name="pergunta5">
+                <label for="p5e">Levantamento</label><br>
+                
+                <input type="checkbox" id="p5f" name="pergunta5">
+                <label for="p5f">Drible de Mão</label><br>
+            
+            </form>
+        </section>
+        <section>
+            <h2>Envie uma foto, PDF ou apresentação contendo uma pesquisa sobre a história do vôlei.
+            </h2>
+            <form>
+              <input type="file" id="p6" name="pergunta6">
+              <label for="p6">Anexar arquivo</label>
+            
+            </form>
+        </section>
+        <section>
+            <h2>Qual país é considerado o berço do vôlei?
+            </h2>
+            <form>
+              <select name="pergunta7" id="p7">
+                <option value="Brasil">Brasil</option>
+                <option value="Itália">Itália</option>
+                <option value="Estados Unidos">Estados Unidos</option>
+                <option value="Japão">Japão</option>
+              </select>
+            </form>
+        </section>
+        <section>
+            <h2>Observe a imagem de um jogador realizando um fundamento e identifique qual é o movimento representado.                
+            </h2>
+            <figure><img src="{03151235-04D6-4CD9-B51A-76422632B9CF}_Volei_treino_Felipe_600.jpg" alt="Atleta fazendo Manchete">
+                <figcaption>Imagem de um atleta praticando vôlei</figcaption>
+            </figure>
+            <input 
+            type="text" 
+            id="p8" 
+            name="pergunta8"
+            placeholder="Digite sua resposta aqui...">
+            </form>
+        </section>
+       
+        <section>
+             <button onclick="corrigirQuiz()">
+               Corrigir Quiz
+             </button>
+
+            <div id="resultado"></div>
+        </section>
+      
+        <section>
+  <h2>Verifique suas respostas</h2>
+
+  <details>
+    <summary>Clique aqui para ver as respostas do quiz</summary>
+
+    <ol>
+      <li>6</li>
+      <li>Saque</li>
+      <li>Bloqueio</li>
+      <li>09/02/1895</li>
+      <li>Saque, Manchete, Bloqueio e Levantamento</li>
+      <li>envio do arquivo solicitado</li>
+      <li>Estados Unidos</li>
+      <li>Manchete</li>
+    </ol>
+  </details>
+</section>
+
+<section>
+      <h2>Tabela de pontuação</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Pontuação</th>
+            <th>Resultado</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>0 a 2</td>
+            <td>Vai aprender sobre o vôlei rapaz....</td>
+          </tr>
+
+          <tr>
+            <td>3 a 5</td>
+            <td>Você conhece bem sobre Vôlei.</td>
+          </tr>
+
+          <tr>
+            <td>6 a 7</td>
+            <td>Muito bom! Você entende bastante sobre esse esporte.</td>
+          </tr>
+
+          <tr>
+            <td>8</td>
+            <td>Perfeito! Você é fã de Vôlei.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+
+    <section>
+      <h2>Feedback do aluno</h2>
+
+      <form>
+        <fieldset>
+          <legend>Conte sua opinião</legend>
+
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome"><br>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email"><br>
+
+          <label for="comentario">Comentário:</label><br>
+          <textarea id="comentario" name="comentario" rows="4" placeholder="Digite sua opinião"></textarea><br>
+
+          <button type="submit">Enviar</button>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Quiz sobre Vôlei</p>
+    <p>Projeto criado em aula usando HTML e CSS, criado por Emanuel Lachman</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
